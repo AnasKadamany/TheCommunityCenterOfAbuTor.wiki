@@ -103,5 +103,11 @@ _This is the Data Flow_:
 ### Entity Relational Diagram (EDR)
 ![ERD](https://github.com/user-attachments/assets/f9ee8537-6502-41d5-be8f-77b3280a2138)
 
+## Sequence Diagrams
+### Admin adding new events/news
+![sequenceDiagramForAddingNewsOrEvents](https://github.com/user-attachments/assets/64628d88-e6b2-44cf-bdc2-280297564335)
+### User filling a form and register it
+![sequenceDiagramForFillingAForm1](https://github.com/user-attachments/assets/f7111a36-ede0-4731-8aff-67bbd41955c0)
+
 **This architecture provides a robust foundation for the Community Center website, allowing for efficient operation while maintaining system security
 through proper separation of concerns between the presentation layer, business logic, and data storage.**
