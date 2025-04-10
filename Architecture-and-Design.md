@@ -68,7 +68,7 @@ The layer which all kinds of storing/deleting operations are operating, where al
    - Created At (DATE): Account creation timestamp.
 
 2. News Table
-   - ID (primary key).
+   - Image (String): Image for the news.
    - Title (STRING): News article headline.
    - Description (STRING): Body content of news articles.
    - Date (DATE): Publication date.
