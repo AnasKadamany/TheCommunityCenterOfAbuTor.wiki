@@ -57,6 +57,7 @@ The layer which all kinds of storing/deleting operations are operating, where al
 > [!NOTE]
 > The database implements a relational structure with the Events table connected to the EventJoins table through the EventID foreign key relationship, allowing for tracking registrations associated with specific events.
 
+_This is the Data Flow_:
 ![dataflow](https://github.com/user-attachments/assets/e12d66b4-e473-4825-a237-a511dac6bc1f)
 
 ## Database Design
