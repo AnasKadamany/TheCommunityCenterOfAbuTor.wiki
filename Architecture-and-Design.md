@@ -99,7 +99,7 @@ _This is the Data Flow_:
    - Is Solved (BOOLEAN): Resolution status.
    - Created At (DATE): Submission timestamp.
 
-## Entity Relational Diagram (EDR)
+## Entity Relational Diagram (ERD)
 ![ERD](https://github.com/user-attachments/assets/f9ee8537-6502-41d5-be8f-77b3280a2138)
 
 # Sequence Diagrams
