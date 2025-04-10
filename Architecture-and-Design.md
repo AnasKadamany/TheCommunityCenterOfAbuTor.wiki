@@ -1,10 +1,9 @@
-# Architecture
-## System overview
+# System overview
 The Community Center of Abu Tor website implements a classic three-tier architecture, consisting of an Application layer, Backend services layer, and Database layer. This separation of concerns allows for modular development, easier maintenance, and scalability as user needs grow. The system follows a traditional client-server model, using standard HTTP requests and responses for communication between tiers.
 The data flows linearly from the Application through the Backend to the Database for storage operations, and in reverse for retrieval operations. This unidirectional flow simplifies debugging and enhances security by ensuring that the user interface never directly accesses the database. All business logic is centralized in the Backend layer, which serves as the system's core processing unit.
 
-## System Components
-### Application Layer
+# System Components
+## Application Layer
 The Application layer is built with native HTML, CSS, and JavaScript, split into two primary interfaces:
 
 1. Admin Interface
@@ -19,7 +18,7 @@ The Application layer is built with native HTML, CSS, and JavaScript, split into
 > [!NOTE]
 > The Application layer uses vanilla JavaScript for DOM manipulation and form handling, with CSS for responsive design to ensure accessibility across devices. AJAX requests are used to communicate asynchronously with the Backend API.
 
-### Backend Layer
+## Backend Layer
 The Backend layer contains several functional modules that process requests from the Application layer:
 1. Authentication Module
    - Handles admin login functionality.
@@ -52,7 +51,7 @@ The Backend layer contains several functional modules that process requests from
 
 The Backend is implemented using server-side technologies like PHP or Node.js, responding to HTTP requests from the client application and providing both data and rendered HTML fragments as needed.
 
-### Database Layer
+## Database Layer
 The layer which all kinds of storing/deleting operations are operating, where all the tables exist.
 > [!NOTE]
 > The database implements a relational structure with the Events table connected to the EventJoins table through the EventID foreign key relationship, allowing for tracking registrations associated with specific events.
@@ -60,8 +59,8 @@ The layer which all kinds of storing/deleting operations are operating, where al
 _This is the Data Flow_:
 ![dataflow](https://github.com/user-attachments/assets/e12d66b4-e473-4825-a237-a511dac6bc1f)
 
-## Database Design
-### Database Schemas
+# Database Design
+## Database Schemas
 1. Users Table
    - Username (STRING): Unique identifier for system users.
    - Password (STRING): Securely hashed user passwords.
@@ -100,13 +99,13 @@ _This is the Data Flow_:
    - Is Solved (BOOLEAN): Resolution status.
    - Created At (DATE): Submission timestamp.
 
-### Entity Relational Diagram (EDR)
+## Entity Relational Diagram (EDR)
 ![ERD](https://github.com/user-attachments/assets/f9ee8537-6502-41d5-be8f-77b3280a2138)
 
-## Sequence Diagrams
-### Admin adding new events/news
+# Sequence Diagrams
+## Admin adding new events/news
 ![sequenceDiagramForAddingNewsOrEvents](https://github.com/user-attachments/assets/64628d88-e6b2-44cf-bdc2-280297564335)
-### User filling a form and register it
+## User filling a form and register it
 ![sequenceDiagramForFillingAForm1](https://github.com/user-attachments/assets/f7111a36-ede0-4731-8aff-67bbd41955c0)
 
 **This architecture provides a robust foundation for the Community Center website, allowing for efficient operation while maintaining system security
