@@ -62,42 +62,42 @@ The layer which all kinds of storing/deleting operations are operating, where al
 ## Database Design
 ### Database Schemas
 1. Users Table
-   - Username (STRING): Unique identifier for system users
-   - Password (STRING): Securely hashed user passwords
-   - Role (STRING): User permission level (admin/regular)
-   - Created At (DATE): Account creation timestamp
+   - Username (STRING): Unique identifier for system users.
+   - Password (STRING): Securely hashed user passwords.
+   - Role (STRING): User permission level (admin/regular).
+   - Created At (DATE): Account creation timestamp.
 
 2. News Table
-   - ID (primary key)
-   - Title (STRING): News article headline
-   - Description (STRING): Body content of news articles
-   - Date (DATE): Publication date
+   - ID (primary key).
+   - Title (STRING): News article headline.
+   - Description (STRING): Body content of news articles.
+   - Date (DATE): Publication date.
 
 3. Events Table
-   - EventID (INT): Primary key identifier
-   - Image (STRING): Path to event promotional image
-   - Description (STRING): Detailed event information
-   - Type (STRING): Category of event
-   - Date (DATE): Scheduled event date
-   - Created At (DATE): Record creation timestamp
+   - EventID (INT): Primary key identifier.
+   - Image (STRING): Path to event promotional image.
+   - Description (STRING): Detailed event information.
+   - Type (STRING): Category of event.
+   - Date (DATE): Scheduled event date.
+   - Created At (DATE): Record creation timestamp.
 
 4. EventJoins Table
-   - EventID (INT): Foreign key linking to Events table
-   - Name (STRING): Registrant's name
-   - Email (STRING): Contact email
-   - PhoneNo (STRING): Contact phone number
-   - Reason (STRING): Purpose for joining event
-   - Is Confirmed (BOOLEAN): Registration approval status
-   - Created At (DATE): Registration submission timestamp
+   - EventID (INT): Foreign key linking to Events table.
+   - Name (STRING): Registrant's name.
+   - Email (STRING): Contact email.
+   - PhoneNo (STRING): Contact phone number.
+   - Reason (STRING): Purpose for joining event.
+   - Is Confirmed (BOOLEAN): Registration approval status.
+   - Created At (DATE): Registration submission timestamp.
 
 5. Complaints Table
-   - Name (STRING): Complainant's name
-   - Email (STRING): Contact email
-   - Phone (STRING): Contact phone number
-   - Description (STRING): Complaint details
-   - Images (STRING): Paths to supporting images
-   - Is Solved (BOOLEAN): Resolution status
-   - Created At (DATE): Submission timestamp
+   - Name (STRING): Complainant's name.
+   - Email (STRING): Contact email.
+   - Phone (STRING): Contact phone number.
+   - Description (STRING): Complaint details.
+   - Images (STRING): Paths to supporting images.
+   - Is Solved (BOOLEAN): Resolution status.
+   - Created At (DATE): Submission timestamp.
 
 ### Entity Relational Diagram (EDR)
 ![ERD](https://github.com/user-attachments/assets/f9ee8537-6502-41d5-be8f-77b3280a2138)
