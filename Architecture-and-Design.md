@@ -34,27 +34,26 @@ The Backend layer contains several functional modules that process requests from
    - Maintains event state across the system.
 
 3. Event Registration Module
-   - Processes join requests from users
-   - Retrieves pending registration requests for admin review
-   - Handles request approval workflow
-   - Updates registration status
+   - Processes join requests from users.
+   - Retrieves pending registration requests for admin review.
+   - Handles request approval workflow.
+   - Updates registration status.
 
 4. News Management Module
-   - Retrieves news articles from the database
-   - Processes news creation, updates, and deletions
-   - Handles content formatting and metadata
+   - Retrieves news articles from the database.
+   - Processes news creation, updates, and deletions.
+   - Handles content formatting and metadata.
 
 5. Complaint Processing Module
-   - Handles complaint submissions from users
-   - Routes complaints to appropriate administrators
-   - Manages complaint status updates
-   - Archives resolved complaints
+   - Handles complaint submissions from users.
+   - Routes complaints to appropriate administrators.
+   - Manages complaint status updates.
+   - Archives resolved complaints.
 
 The Backend is implemented using server-side technologies like PHP or Node.js, responding to HTTP requests from the client application and providing both data and rendered HTML fragments as needed.
 
 ### Database Layer
-The Database layer provides persistent storage organized into five key tables:
-
+The layer which all kinds of storing/deleting operations are operating, where all the tables exist.
 > [!NOTE]
 > The database implements a relational structure with the Events table connected to the EventJoins table through the EventID foreign key relationship, allowing for tracking registrations associated with specific events.
 
