@@ -49,7 +49,7 @@ The Backend layer contains several functional modules that process requests from
    - Manages complaint status updates.
    - Archives resolved complaints.
 
-The Backend is implemented using server-side technologies like PHP or Node.js, responding to HTTP requests from the client application and providing both data and rendered HTML fragments as needed.
+The Backend is implemented using server-side technologies like Node.js, Bcrypt, Mango, JWT, and Express, responding to HTTP requests from the client application and providing both data and rendered HTML fragments as needed.
 
 ## Database Layer
 The layer which all kinds of storing/deleting operations are operating, where all the tables exist.
